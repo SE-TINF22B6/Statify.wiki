@@ -1,3 +1,3 @@
 ### Weekly Meetings:
-⌚ Tuesday, 15:30
+⌚ Tuesday, 15:30  
 📍 Discord 
