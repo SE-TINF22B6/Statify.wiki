@@ -8,14 +8,14 @@ o Software design & development quality
 o Documentation quality  
 o Process management & team work  
 o Individual contribution  
-### Understand business need - 25%
+### Understand business need
 o Vision  
 o Scope  
 o Use cases / user stories – at least 5 high-level use cases reflecting the
 main functions of your software (excluding user login)  
 o Software requirement specifications and non-functionals  
 o Relevant UML diagrams  
-### Project management – 25%
+### Project management
 o Active management of scrum board  
 o Continuous hours tracking (including task category/team member
 breakdown)  
@@ -24,7 +24,7 @@ o Cost estimation (Function points or Storypoints)
 o Artifacts management/version control, including source code and
 documents  
 o Risk management (live) document  
-### Technical ability - 25%
+### Technical ability
 o Demo -- Must have more than Login/Registration and match your
 Scope  
 o Design documents, including UML diagrams  
@@ -37,7 +37,7 @@ etc.) setup description
 can trigger all kinds of things, metrics, tests, deployment, IDE,
 git and PM should be integrated  
 o Source code (your repository must be accessible by me)  
-### Quality - 25%
+### Quality
 o Design patterns  
 o Clean code principles  
 o Testing (test cases, test reports)  
